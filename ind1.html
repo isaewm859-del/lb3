@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблица</title>
+    <style>
+        body {
+            margin: 20px;
+            overflow: auto; 
+        }
+
+        table {
+            width: 1600px; 
+            height: 800px;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        thead {
+            position: sticky;
+            top: 0;
+            background-color: #3c83bd; 
+            z-index: 1;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px 15px;
+            text-align: center;
+            font-size: 20px;
+            
+        }
+
+        
+        th {
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+        }
+
+        
+        tbody tr:nth-child(even) {
+            background-color: #f7f4f4;
+        }
+
+     
+        
+        table tbody td:first-child {
+            position: sticky;
+            left: 0;
+            z-index: 1;
+            background-color: #4fafc0; 
+            color: rgb(0, 0, 0); 
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>Header 1</th>
+                <th>Header 2</th>
+                <th>Header 3</th>
+                <th>Header 4</th>
+                <th>Header 5</th>
+                <th>Header 6</th>
+                <th>Header 7</th>
+                <th>Header 8</th>
+                <th>Header 9</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td>Line 1</td>
+                <td>235</td>
+                <td>123</td>
+                <td>42</td>
+                <td>86</td>
+                <td>23</td>
+                <td>123</td>
+                <td>41</td>
+                <td>124</td>
+                <td>345</td>
+            </tr>
+            
+            <tr>
+                <td>Line 2</td>
+                <td>53</td>
+                <td>3</td>
+                <td>413</td>
+                <td>121</td>
+                <td>32</td>
+                <td>67</td>
+                <td>43</td>
+                <td>0</td>
+                <td>4</td>
+            </tr>
+            
+            <tr>
+                <td>Line 3</td>
+                <td>34</td>
+                <td>63</td>
+                <td>25</td>
+                <td>7</td>
+                <td>23</td>
+                <td>123</td>
+                <td>43</td>
+                <td>12</td>
+                <td>1</td>
+            </tr>
+
+            <tr>
+                <td>Line 4</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+                <td>23</td>
+            </tr>
+            
+            <tr>
+                <td>Line 5</td>
+                <td>2</td>
+                <td>23</td>
+                <td>56</td>
+                <td>37</td>
+                <td>25</td>
+                <td>66</td>
+                <td>313</td>
+                <td>4</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>Line 6</td>
+                <td>11</td>
+                <td>22</td>
+                <td>33</td>
+                <td>44</td>
+                <td>55</td>
+                <td>66</td>
+                <td>77</td>
+                <td>88</td>
+                <td>99</td>
+            </tr>
+            <tr>
+                <td>Line 7</td>
+                <td>999</td>
+                <td>888</td>
+                <td>777</td>
+                <td>666</td>
+                <td>555</td>
+                <td>444</td>
+                <td>333</td>
+                <td>222</td>
+                <td>111</td>
+            </tr>
+            <tr>
+                <td>Line 8</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>Line 9</td>
+                <td>9</td>
+                <td>8</td>
+                <td>7</td>
+                <td>6</td>
+                <td>5</td>
+                <td>4</td>
+                <td>3</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

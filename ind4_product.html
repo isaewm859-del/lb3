@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смартфон TECNO Camon 40 — WOYAM</title>
+    <!-- Подключение того же шрифта из Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Стили шапки (копируем из index.html) */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #3498db;
+        }
+
+        header img {
+            height: 60px;
+            border-radius: 5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            margin: 0 5px;
+        }
+
+        nav a:hover {
+            background-color: #3498db;
+            transform: translateY(-2px);
+        }
+
+        /* Стили для галереи изображений */
+        .gallery {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .small-images {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .small-images img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border: 2px solid transparent;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: border-color 0.3s ease;
+        }
+
+        .small-images img:hover {
+            border-color: #3498db;
+        }
+
+        .main-image {
+            flex: 1;
+        }
+
+        .main-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Основные стили для страницы товара */
+        main {
+            padding: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .product-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .product-info {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .specs {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .specs ul {
+            list-style-position: inside;
+        }
+
+        .specs li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+        }
+
+        .description {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .add-to-cart {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin: 25px auto 0;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .add-to-cart:hover {
+            background-color: #2980b9;
+            transform: scale(1.03);
+        }
+
+        /* Дополнительные элементы */
+        .rating {
+            color: #f39c12;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .delivery-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #27ae60;
+            margin: 20px 0;
+        }
+
+        /* Стили подвала (копируем из index.html) */
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 30px;
+            border-top: 3px solid #3498db;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        footer a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #1abc9c;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img
+            src="https://yt3.googleusercontent.com/XiyFBxWV6il_FUQXDEvFnb3---sew_TXZyghd2522QU8jxtet01Nf9gUnPHHObtFEv3Fv_jUaw=s900-c-k-c0x00ffffff-no-rj"
+            alt="Логотип"
+            width="100"
+            height="60"
+        >
+
+        <nav>
+            <ul>
+                <li><a href="ind4.html">Главная</a></li>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Корзина</a></li>
+                <li><a href="info.html">Доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Смартфон TECNO Camon 40 8/256Gb, NFC, AMOLED, 120Гц, 5200мAч, черный</h1>
+        <div class="gallery">
+            <div class="small-images">
+                <a href="ind4_product.html"><img
+                    src="https://cdn.citilink.ru/KADPlcXsbM0hhMfFzGZM2I269CUJRcLR_Tm0PdfRXig/resizing_type:fit/gravity:sm/width:400/height:400/plain/product-images/05cf9127-b9bd-4182-9bde-296476b4d179.jpg"
+                    alt="Вид спереди"
+                    
+                >
+                </a>
+                <a href="ind4.1_product.html"><img
+                    src="https://cdn.citilink.ru/vj7QR36wieAuokN7k_5zQ-itosImYQRT71AK_zNPb3U/resizing_type:fit/gravity:sm/width:1200/height:750/plain/product-images/ef3aca66-a70e-4928-a39f-915543c3c697.jpg"
+                    alt="Вид сбоку"
+                    
+                >
+                </a>
+                <a href="ind4.2_product.html"><img
+                    src="https://cdn.citilink.ru/wItoxyCyGsyRtii6ZO5fG1QoQAIvXJqnsevuyOaYbGk/resizing_type:fit/gravity:sm/width:1200/height:750/plain/product-images/cc2520c7-15f4-4a4b-af94-b93519a1d256.jpg"
+                    alt="Задняя панель"
+                    
+                >
+                </a>
+            </div>
+
+            <div class="main-image">
+                <img
+                    id="main-product-image"
+                    src="https://cdn.citilink.ru/KADPlcXsbM0hhMfFzGZM2I269CUJRcLR_Tm0PdfRXig/resizing_type:fit/gravity:sm/width:400/height:400/plain/product-images/05cf9127-b9bd-4182-9bde-296476b4d179.jpg"
+                    alt="Смартфон TECNO Camon 40"
+                >
+            </div>
+        </div>
+
+        <div class="product-info">
+            <section class="specs">
+                <h2>Характеристики</h2>
+                <ul>
+                    <li><strong>Экран:</strong> AMOLED, 6.78" (2436x1080)</li>
+                    <li><strong>Процессор:</strong> MediaTek Helio G100 Ultimate</li>
+                    <li><strong>Память:</strong> оперативная 8 ГБ, встроенная 256 ГБ</li>
+                    <li><strong>Аккумулятор:</strong> Li-Pol, 5200 мAч, несъемный</li>
+                    <li><strong>Камера:</strong> 50 Мп (основная) + 8 Мп (сверхширокоугольная)</li>
+                    <li><strong>Сканер отпечатка пальцев:</strong> экран</li>
+                    <li><strong>Цвет:</strong> черный</li>
+                    <li><strong>Материал корпуса:</strong> пластик/стекло</li>
+                    <li><strong>Вес:</strong> 195 г</li>
+                </ul>
+            </section>
+
+            <section class="description">
+                <h2>Описание</h2>
+                <p>Современный смартфон TECNO Camon 40 сочетает в себе высокую производительность и стильный дизайн. Большой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает плавную картинку и яркие цвета.</p>
+                <p>Мощный процессор Helio G100 Ultimate справится с любыми задачами — от повседневных приложений до требовательных игр. Вместительная память 8/256 ГБ позволит хранить тысячи фотографий и приложений.</p>
+                <p>Продвинутая система камер с основным модулем 50 Мп сделает потрясающие снимки в любых условиях освещения. Аккумулятор ёмкостью 5200 мАч обеспечит целый день активного использования.</p>
+
+                <div class="rating">
+                    Рейтинг: ★★★★★☆ (4.5 из 5)
+                </div>
+
+                <div class="delivery-info">
+                    <strong>Бесплатная доставка</strong> по городу при заказе от 5000 руб.
+                </div>
+
+                <p><strong>Цена: 16 990 руб.</strong></p>
+
+                <button class="add-to-cart">Добавить в корзину</button>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p style="font-weight: bold;">8 800 555-35-35</p>
+        <p style="color: #929292;">
+            &copy; 2026, Знание. Все права защищены
+        </p>
+        <p>
+            Соцсети:
+            <a href="#">VK</a> |
+            <a href="#">Telegram</a> |
+            <a href="#">MAX</a>
+        </p>
+    </footer>
+
+</body>
+</html>
